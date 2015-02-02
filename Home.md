@@ -1,4 +1,5 @@
 Welcome to the Team04Project wiki!
-gun
+
+chenrui is joined
 
 yufei is joined
