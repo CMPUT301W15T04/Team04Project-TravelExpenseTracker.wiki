@@ -14,7 +14,8 @@ youdong: layout editting
 
 Plan : dont divide sub group by steps
 divide the task by user stories (since everything have to match).
-1. write use cases
+FIRST OF ALL:
+write use cases
 The app requirements are abstract and the code is really detailed.
 figure out what the user requirements do mean.
 (What the app actually should do? If you have any concerns, you need to talk with your prof(customer).
