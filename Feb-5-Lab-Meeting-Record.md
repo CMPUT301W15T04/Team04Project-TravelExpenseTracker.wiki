@@ -10,7 +10,7 @@ yufei: check instruction
 yzhang: draw the storyboard
 youdong: layout editting
 
-3.What is blocking you
+3. What is blocking you
 
 Plan : dont divide sub group by steps
 divide the task by user stories (since everything have to match).
