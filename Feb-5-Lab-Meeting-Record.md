@@ -23,7 +23,7 @@ start the project ASAP. DO IT EARLY!
 
 
 Note:
-any progress should be pushed to github(If you dont mess the project up just bulid a new branch.)
+any progress should be pushed to github(If you don't want mess the project up just bulid a new branch.)
 1. all the parts worth marks.
 2. test parts is the only code parts for Project part II(need to match up use cases).
 3. test for use cases:
