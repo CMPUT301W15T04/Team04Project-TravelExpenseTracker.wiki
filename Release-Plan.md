@@ -1,7 +1,7 @@
 **Feb 02:** 
 Project part 1 due date.
 
-**Feb 02: **
+**Feb 02:**
 Project part 2 starts.
 
 **Feb 05:**
