@@ -13,9 +13,13 @@ Hope this wiki give you a brief introduction about our application.
 
 [Release Plan](Release Plan)
 
+[UML](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/tree/master/doc/UMLs)
+
+[Sequence Diagram](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/tree/master/doc/Sequence%20Diagrams)
+
 [StoryBoard](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/tree/master/doc)
 
-[Mockup](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/blob/master/doc/MockupDraftVersion1.png)
+[Mockup](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/tree/master/doc/MockUps)
 
 [Requirements from the Client](Requirements from Client)
 
