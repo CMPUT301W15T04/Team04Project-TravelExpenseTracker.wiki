@@ -13,3 +13,4 @@ Tag : a descriptive word or phrase applied to a person, group, organization, etc
 Approves : to consent or agree to 
 
 Claim Status: a status describe the claim. Also it can restrict editting if needed.
+
