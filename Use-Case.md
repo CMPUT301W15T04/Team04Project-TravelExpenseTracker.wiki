@@ -6,26 +6,29 @@
 
 [4.EditClaim](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/4.EditClaim)
 
-[5.](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/5.DeleteClaim)
+[5.DeleteClaim](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/5.DeleteClaim)
 
-[6.](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/6.AddTagsInClaim)
+[6.AddTagsInClaim](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/6.AddTagsInClaim)
 
-[7.](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/7.EditTagsAndDestinationinClaim)
+[7.EditTagsAndDestinationinClaim](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/7.EditTagsAndDestinationinClaim)
 
-[8.](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/8.AddaNewExpenseItem)
+[8.AddaNewExpenseItem](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/8.AddaNewExpenseItem)
 
-[9.](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/9.EditExpenseItems)
+[9.EditExpenseItems](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/9.EditExpenseItems)
 
-[10.]()
+[10.ViewAnExpense](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/10.ViewAnExpense)
 
-[10.]()
+[11.DeleteAnExpense](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/11.DeleteAnExpense)
 
-[10.]()
+[12.SubmitAClaim](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/12.SubmitAClaim)
 
-[10.]()
+[13.ViewAClaim(Approver)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/13.ViewAClaim(Approver))
 
-[10.]()
-[10.]()
-[10.]()
+[14.NameAndCommentsByApprover](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/14.NameAndCommentsByApprover)
 
+[15.ApproveOrReturnAClaim](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/15.ApproveOrReturnAClaim)
+
+[16.ViewTheApproverNameCommentsAndStatus(SentBackByApprover)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/16.ViewTheApproverNameCommentsAndStatus(SentBackByApprover))
+
+[17.SearchClaimsByTags](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/17.SearchClaimsByTags)
 
