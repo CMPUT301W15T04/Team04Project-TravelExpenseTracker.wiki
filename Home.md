@@ -13,6 +13,10 @@ Hope this wiki give you a brief introduction about our application.
 
 [Release Plan](Release Plan)
 
+[StoryBoard](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/tree/master/doc)
+
+[Mockup](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/blob/master/doc/MockupDraftVersion1.png)
+
 [Requirements from the Client](Requirements from Client)
 
 [Updated Requirements](Updated requirements)
