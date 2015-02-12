@@ -26,3 +26,5 @@ No time to discuss, some parts are ambigious.
 
 4.Joshua's advice:
 work together
+
+At least one test for each user case.
