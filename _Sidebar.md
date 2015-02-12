@@ -7,9 +7,3 @@
 [License](LICENSE)
 
 [Release Plan](Release Plan)
-
-[Requirements from the Client](Requirements from Client)
-
-[Updated Requirements](Updated requirements)
-
-[Project Webservice Notes](Project Webservice Notes)
