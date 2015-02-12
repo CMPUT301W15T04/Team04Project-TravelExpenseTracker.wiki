@@ -1,16 +1,20 @@
-User : a person who uses this application
+**User** : a person who uses this application
 
-Claimant : aerson who makes a claim
+**Claimant** : a person who makes a claim with detailed information
 
-Approver : a person who approves claims submitted by claimants
+**Approver** : a person who can approve claims submitted by claimants
 
-Claim : a request or demand for payment in accordance with an insurance policy, a workers' compensation law, etc.
+**Claim** : a request from use which catains detailed information for approval by the approver.
 
-Expense : a cost or charge with associated details.
+**Expense** : a cost item/event with associated details.
 
-Tag : a descriptive word or phrase applied to a person, group, organization, etc., as a label or means of identification; epithet.
+**Tag** : a descriptive word or phrase applied to a person, group, organization, etc., as a label or means of identification; epithet.
 
-Approves : to consent or agree to 
+**Approves** : an action from the approver. Making claims be approved/denied.
 
-Claim Status: a status describe the claim. Also it can restrict editting if needed.
+**Claim Status** : a status describe the claim. Also it can restrict editting if needed.
 
+**Sort** : Order claims by the start date of claims, from most recent("in progress" is treated as the most recent) to oldest
+
+**Activities** :
+**MainActivity** : need to be updated.
