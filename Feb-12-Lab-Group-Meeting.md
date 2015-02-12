@@ -28,3 +28,9 @@ No time to discuss, some parts are ambigious.
 work together
 
 At least one test for each user case.
+
+test should simulate the users action.
+
+the format should follow the code on the labs.
+
+Glossary need resources.
