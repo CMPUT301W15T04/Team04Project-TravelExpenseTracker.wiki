@@ -1,3 +1,5 @@
+**TravelExpenseTracker**: the name of this application ([see license here](License))
+
 **User** : a person who uses this application
 
 **Claimant** : a person who makes a claim with detailed information
