@@ -23,3 +23,6 @@ Yufei/Chenrui:
 many ways for a task, try to find a better way.
 Weijing: 
 No time to discuss, some parts are ambigious.
+
+4.Joshua's advice:
+work together
