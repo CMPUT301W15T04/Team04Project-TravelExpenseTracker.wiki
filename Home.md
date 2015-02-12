@@ -1,11 +1,5 @@
 Welcome to the Team04Project wiki!
 
-chenrui is joined
+You can navigate to any content of this wiki by clicking right-side hyperlinks.
 
-yufei is joined
-
-Youdong is joined
-
-Weijie is joined
-
-Yang Zhang is joined
+Hope this wiki give you a brief introduction about our application.
