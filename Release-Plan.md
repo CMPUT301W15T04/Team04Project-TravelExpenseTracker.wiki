@@ -60,21 +60,6 @@ Project part 4 starts.
 All the functions should be finished(excluding tags and destinations) and tested offline.
 No implementaion for storage.
 
-**Mar 02 ~ Mar 16:**
-Debugging. Optimize the code. Check the coding style and comments.
-Implementing the storage feature which can make the data be pesistence, this part will base on Gson(By Chenrui)
-Implementing the tags and destinations feature.
-
-**Mar 16:**
-Project part 4 ends.
-
-**=====================**
-
-**PLAN TODO:**
-**Mar 16:**
-Project part 5 starts.
-Debugging. Optimize the code. Check the coding style and comments.
-
     US01.06.01
     As a claimant, I want entered information to be remembered, so that I do not lose data.
 
@@ -110,7 +95,13 @@ Debugging. Optimize the code. Check the coding style and comments.
 
     US09.01.01
     As a claimant, I want to make and work on expense claims and items while offline, and push application and expense information online once I get connectivity.
+**Mar 02 ~ Mar 16:**
+Debugging. Optimize the code. Check the coding style and comments.
+Implementing the storage feature which can make the data be pesistence, this part will base on Gson(By Chenrui)
+Implementing the tags and destinations feature.
 
-**Apr 7:**
-Project part 5 ends.
+**Mar 16:**
+Project part 4 ends.
+
+**=====================**
 
