@@ -22,10 +22,9 @@
 
 [12.SubmitAClaim](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/12.SubmitAClaim)
 
-[13.ClaimStatusChanged](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/13.-ClaimStatusChanged)
-
-
 [13.ViewAClaim(Approver)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/13.ViewAClaim(Approver))
+
+[13.ClaimStatusChanged](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/13.-ClaimStatusChanged)
 
 [14.NameAndCommentsByApprover](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/14.NameAndCommentsByApprover)
 
