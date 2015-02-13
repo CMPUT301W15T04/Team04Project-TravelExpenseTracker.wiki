@@ -19,7 +19,7 @@ Hope this wiki give you a brief introduction about our application.
 
 [StoryBoard](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/Storyboard-(version-1))
 
-[Mockup](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/blob/master/doc/MockUps/MockupDraftVersion3.png)
+[Mockup](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/Mockup)
 
 [Requirements from the Client](Requirements from Client)
 
