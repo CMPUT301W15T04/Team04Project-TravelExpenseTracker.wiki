@@ -21,12 +21,12 @@ As a claimant, I want an expense claim to record one or more **destinations** of
 
 
 ###To Do###
-USXX.XX.01
+US01.03.01
 
-description here
+As a claimant, I want to **view an expense claim and its details**.
 
 
-![US01.02.01_01](to do)
+![US01.03.01_01](to do)
 ***
 
 
