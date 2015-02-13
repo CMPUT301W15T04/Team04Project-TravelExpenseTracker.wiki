@@ -17,7 +17,7 @@ Hope this wiki give you a brief introduction about our application.
 
 [Sequence Diagram](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/tree/master/doc/Sequence%20Diagrams)
 
-[StoryBoard](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/tree/master/doc)
+[StoryBoard](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/Storyboard-(version-1))
 
 [Mockup](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/tree/master/doc/MockUps)
 
