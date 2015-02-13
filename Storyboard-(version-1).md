@@ -13,5 +13,5 @@ US01.02.01
 As a claimant, I want an expense claim to record one or more **destinations** of travel and an associated **reason** for travel to each destination.
 
 
-![US01.02.01_01]()
+![US01.02.01_01](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/blob/master/doc/Storyboard/2.%20Record%20Destination%20And%20Reason%20In%20Claim/01.png)
 ***
