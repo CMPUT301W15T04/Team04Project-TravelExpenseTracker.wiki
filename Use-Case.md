@@ -38,3 +38,5 @@
 
 
 [20 As an approver cannot return or approve an expense claim for which approver is the claimant.](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/20-As-an-approver-cannot-return-or-approve-an-expense-claim-for-which-approver-is-the-claimant.)
+
+[21 .ViewAClaim(Approver) sorted by starting date of travel](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/21-.ViewAClaim%28Approver%29-sorted-by-starting-date-of-travel)
