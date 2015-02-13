@@ -1,5 +1,6 @@
 ![storyboard-1](https://github.com/CMPUT301F14T06/Team06MapleSyrup/blob/master/App/doc/storyboard/Storyboard-1.png)
-1:**As a user, I want browse questions.** After I open the app, a list of all questions is displayed on the screen.
+1:**US01.01.01
+As a claimant, I want make an expense claim that records my name, a starting date of travel, and an ending date of travel.
 ***
 ![storyboard-2](https://github.com/CMPUT301F14T06/Team06MapleSyrup/blob/master/App/doc/storyboard/Storyboard-2.png)
 2:Then, **as a user,I want to view a question and its answers.** I click the "view" button on the in the text box of that question. A new window of the selected question and its answers opens.
