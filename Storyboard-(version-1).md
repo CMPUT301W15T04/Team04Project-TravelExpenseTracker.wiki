@@ -2,5 +2,5 @@
 US01.01.01
 
 As a claimant, I want **make an expense claim** that **records my name**, a **starting date** of travel, and an **ending date** of travel.
-![US01.01.01_01](https://github.com/CMPUT301F14T06/Team06MapleSyrup/blob/master/App/doc/storyboard/Storyboard-1.png)
+![US01.01.01_01](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/blob/master/doc/Storyboard/1.%20Record%20Name%20And%20Date%20In%20A%20New%20Claim/01.png)
 ***
