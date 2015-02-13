@@ -32,7 +32,7 @@
 
 [17.ApproveOrReturnAClaim](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/17.ApproveOrReturnAClaim)
 
-[18.ViewTheApproverNameCommentsAndStatus(SentBackByApprover)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/16.ViewTheApproverNameCommentsAndStatus(SentBackByApprover))
+[18.ViewTheApproverNameCommentsAndStatus(SentBackByApprover)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/18.ViewTheApproverNameCommentsAndStatus%28SentBackByApprover%29)
 
 [19.SearchClaimsByTags](https://github.com/CMPUT301W15T04/Team04ProjectTravelExpenseTracker/wiki/17.SearchClaimsByTags)
 
