@@ -20,13 +20,13 @@ As a claimant, I want an expense claim to record one or more **destinations** of
 
 
 
-###To Do###
+###View Claim###
 US01.03.01
 
 As a claimant, I want to **view an expense claim and its details**.
 
 
-![US01.03.01_01](to do)
+![US01.03.01_01](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/blob/master/doc/Storyboard/3.%20ViewClaim/01.png)
 ***
 
 
