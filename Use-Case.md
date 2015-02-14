@@ -22,7 +22,7 @@
 
 [12.SubmitAClaim(US07.01.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/12.SubmitAClaim%28US07.01.01%29)
 
-[13.ClaimStatusChanged](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/13.-ClaimStatusChanged)
+[13.ClaimStatusChanged(US07.03.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/13.-ClaimStatusChanged%28US07.03.01%29)
 
 [14.SeeFeedback(US07.05.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/14.SeeFeedback%28US07.05.01%29)
 
