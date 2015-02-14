@@ -1,3 +1,9 @@
+###0 Quick Show Up This App###
+Overall.
+![Overall]
+(https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/blob/master/doc/Storyboard/00.png)
+
+***
 ###1 Record Name And Date In A New Claim###
 US01.01.01
 
