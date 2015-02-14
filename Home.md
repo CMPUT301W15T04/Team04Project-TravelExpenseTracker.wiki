@@ -9,6 +9,8 @@ Hope this wiki give you a brief introduction about our application.
 
 [Glossary](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/Glossary)
 
+[Information Sources](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/Information-Sources)
+
 [License](LICENSE)
 
 [Release Plan](Release Plan)
