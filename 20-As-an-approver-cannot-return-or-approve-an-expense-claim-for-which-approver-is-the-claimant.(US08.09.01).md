@@ -12,7 +12,9 @@ Postcondition: The Approver can not approve or return the claim create by himsel
 
 Basic Flow:
 
-1.System prompts claimant to enter his name
+       1. Start the app, enter a name and "login".  
+          System will identify a person as either a claimant or an approver by the name the usr entered.
+          If the person's name does not exist in the system, that name will be stored.
 
 2.System shows a list of claim
 
@@ -27,6 +29,11 @@ Basic Flow:
 7.Get a message, the Claimant can not return or approve the claim.
 
 8.The status of claim is not changed.
+
+Exceptions:
+
+   1.0  If the person's name is empty.
+        -1.1 system asks claimant to enter a complete name
 
 Test case for US08.09.01 added 2015-02-12
 
