@@ -48,3 +48,5 @@
 [24. approve a submitted expense claim (US08.08.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/24.-approve-a-submitted-expense-claim-%28US08.08.01%29)
 
 [25. Add a photograph to an editable expense item as the receipt (US06.01.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/25.-Add-a-photograph-to-an-editable-expense-item-as-the-receipt-%28US06.01.01%29)
+
+[26. View The Details Of The Item(US.05.01.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/26.-View-The-Details-Of-The-Item%28US.05.01.01%29)
