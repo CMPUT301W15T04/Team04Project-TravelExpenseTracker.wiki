@@ -1,4 +1,4 @@
-###Record Name And Date In A New Claim###
+###1 Record Name And Date In A New Claim###
 US01.01.01
 
 As a claimant, I want **make an expense claim** that **records my name**, a **starting date** of travel, and an **ending date** of travel.
@@ -9,7 +9,7 @@ As a claimant, I want **make an expense claim** that **records my name**, a **st
 
 
 
-###Record Destination And Reason In Claim###
+###2 Record Destination And Reason In Claim###
 US01.02.01
 
 As a claimant, I want an expense claim to record one or more **destinations** of travel and an associated **reason** for travel to each destination.
@@ -20,7 +20,7 @@ As a claimant, I want an expense claim to record one or more **destinations** of
 
 
 
-###View Claim###
+###3 View Claim###
 US01.03.01
 
 As a claimant, I want to **view an expense claim and its details**.
@@ -31,10 +31,21 @@ As a claimant, I want to **view an expense claim and its details**.
 
 
 
-###To Do###
-USXX.XX.01
+###4 EditClaim###
+US01.04.01
 
-description here
+As a claimant, I want to **edit an expense claim while changes are allowed**.
+
+
+![US01.02.01_01](to do)
+***
+
+
+
+###5 DeleteClaim###
+US01.05.01
+
+As a claimant, I want to **delete an expense claim while changes are allowed**.
 
 
 ![US01.02.01_01](to do)
@@ -53,22 +64,18 @@ description here
 
 
 
-###To Do###
-USXX.XX.01
+###7 EditTagsAndDestinationinClaim(US.03.01.01 and US03.02.01 and US03.03.01:)###
+US.03.01.01 
 
-description here
+As a claimant, I want to **give an expense claim one zero or more alphanumeric tags**, so that claims can be organized by me into groups.
 
+US03.02.01 
 
-![US01.02.01_01](to do)
-***
+As a claimant, I want to **manage my personal use of tags by listing the available tags**, adding a tag, renaming a tag, and deleting a tag.
 
+US03.03.01
 
-
-###To Do###
-USXX.XX.01
-
-description here
-
+As a claimant, I want to **filter the list of expense claims by tags**, to **show only those claims that have at least one tag matching any of a given set of one or more filter tags**.
 
 ![US01.02.01_01](to do)
 ***
