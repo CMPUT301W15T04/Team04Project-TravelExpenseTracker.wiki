@@ -93,7 +93,7 @@ description here
 
 
 
-###To Do###
+###9 To Do###
 USXX.XX.01
 
 description here
@@ -104,7 +104,7 @@ description here
 
 
 
-###To Do###
+###10 To Do###
 USXX.XX.01
 
 description here
@@ -115,7 +115,29 @@ description here
 
 
 
-###To Do###
+###11 DeleteAnExpense###
+US04.07.01
+
+As a claimant, I want to **delete an expense item while changes are allowed**.
+
+
+![US01.02.01_01](to do)
+***
+
+
+
+###12 SubmitAClaim###
+US07.01.01
+
+As a claimant, I want to **submit an expense claim for approval, denoting the claim status as submitted**, with **no further changes allowed by me **to the claim information (except the tags).
+
+
+![US01.02.01_01](to do)
+***
+
+
+
+###13 To Do###
 USXX.XX.01
 
 description here
@@ -126,7 +148,7 @@ description here
 
 
 
-###To Do###
+###14 To Do###
 USXX.XX.01
 
 description here
@@ -137,29 +159,7 @@ description here
 
 
 
-###To Do###
-USXX.XX.01
-
-description here
-
-
-![US01.02.01_01](to do)
-***
-
-
-
-###To Do###
-USXX.XX.01
-
-description here
-
-
-![US01.02.01_01](to do)
-***
-
-
-
-###To Do###
+###15 To Do###
 USXX.XX.01
 
 description here
