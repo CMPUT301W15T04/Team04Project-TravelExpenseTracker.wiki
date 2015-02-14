@@ -22,4 +22,4 @@
 ![Expense_detail_dialog_User](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/blob/master/doc/MockUps/Screens/Expense_detail_dialog_User.png)
 
 
-![Mockup](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/blob/master/doc/MockUps/MockupDraftVersion4.png)
+![Mockup](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/blob/master/doc/MockUps/MockupDraftVersion5.png)
