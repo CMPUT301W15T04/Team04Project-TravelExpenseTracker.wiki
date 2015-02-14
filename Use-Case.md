@@ -50,3 +50,6 @@
 [25. Add a photograph to an editable expense item as the receipt (US06.01.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/25.-Add-a-photograph-to-an-editable-expense-item-as-the-receipt-%28US06.01.01%29)
 
 [26. View The Details Of The Item(US.05.01.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/26.-View-The-Details-Of-The-Item%28US.05.01.01%29)
+
+
+[27.NoEmptyElement(US07.02.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/27.NoEmptyElement(US07.02.01))
