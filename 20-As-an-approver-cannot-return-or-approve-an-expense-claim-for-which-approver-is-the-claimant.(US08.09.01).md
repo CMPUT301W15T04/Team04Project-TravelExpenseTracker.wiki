@@ -12,19 +12,21 @@ Postcondition: The Approver can not approve or return the claim create by himsel
 
 Basic Flow:
 
-1.System shows a list of claim
+1.System prompts claimant to enter his name
 
-2.Approver clicks claim which submitted by claimant
+2.System shows a list of claim
 
-3.System displayed the overview of the claim
+3.Approver clicks claim which submitted by claimant
 
-4.Click into the submitted Claim which create by the approver.
+4.System displayed the overview of the claim
 
-5.Click on the status, change to return or approve.
+5.Click into the submitted Claim which create by the approver.
 
-6.Get a message, the Claimant can not return or approve the claim.
+6.Click on the status, change to return or approve.
 
-7.The status of claim is not changed.
+7.Get a message, the Claimant can not return or approve the claim.
+
+8.The status of claim is not changed.
 
 Test case for US08.09.01 added 2015-02-12
 
