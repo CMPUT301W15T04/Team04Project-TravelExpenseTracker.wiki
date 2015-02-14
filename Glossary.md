@@ -28,7 +28,7 @@
 
 # E
 
-**Expense** : a cost item/event with associated details.
+**Expense Item** : a cost item/event with associated details. [expense item resource from Financial Services](http://www.carleton.ca/travel/faq/expense-items-faq/)
 
 # S
 
