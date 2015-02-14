@@ -37,7 +37,7 @@
 [19.SearchClaimsByTags](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/19.SearchClaimsByTags)
 
 
-[20 As an approver cannot return or approve an expense claim for which approver is the claimant.](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/20-As-an-approver-cannot-return-or-approve-an-expense-claim-for-which-approver-is-the-claimant.)
+[20 As an approver cannot return or approve an expense claim for which approver is the claimant.(US08.09.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/20-As-an-approver-cannot-return-or-approve-an-expense-claim-for-which-approver-is-the-claimant.%28US08.09.01%29)
 
 [21 .ViewAClaim(Approver) sorted by starting date of travel(US08.02.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/21-.ViewAClaim%28Approver%29-sorted-by-starting-date-of-travel-%28US08.02.01%29)
 
