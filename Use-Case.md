@@ -1,6 +1,6 @@
-[1.RecordNameAndDateInClaim](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/1.RecordNameAndDateInClaim)
+[1.RecordNameAndDateInClaim(US01.01.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/1.RecordNameAndDateInClaim-%28US01.01.01%29)
 
-[2.RecordDestinationAndReasonInClaim](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/2.RecordDestinationAndReasonInClaim)
+[2.RecordDestinationAndReasonInClaim(US 01.02.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/2.RecordDestinationAndReasonInClaim%28US-01.02.01%29)
 
 [3.ViewClaim](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/3.ViewClaim)
 
