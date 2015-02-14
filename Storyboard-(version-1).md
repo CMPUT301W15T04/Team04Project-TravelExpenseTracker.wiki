@@ -53,10 +53,11 @@ As a claimant, I want to **delete an expense claim while changes are allowed**.
 
 
 
-###To Do###
-USXX.XX.01
+###6 AddTagsInClaim###
 
-description here
+US03.01.01
+
+As a claimant, I want to **give an expense claim one zero or more alphanumeric tags**, so that claims can be organized by me into groups.
 
 
 ![US01.02.01_01](to do)
@@ -83,9 +84,41 @@ As a claimant, I want to **filter the list of expense claims by tags**, to **sho
 
 
 ###8 AddaNewExpenseItem###
-USXX.XX.01
 
-description here
+US04.01.01
+
+As a claimant, I want to **make one or more expense items for an expense claim**, each of which has a date the expense was incurred, a category, a textual description, amount spent, and unit of currency.
+
+US04.01.02
+
+As a claimant, I want **the category for an expense item **to be one of air fare, ground transport, vehicle rental, private automobile, fuel, parking, registration, accommodation, meal, or supplies.
+
+US04.01.03
+
+As a claimant, I want **the currency for an expense amount** to be one of CAD, USD, EUR, GBP, CHF, JPY, or CNY.
+
+US06.01.01
+
+As a claimant, I want to optionally **take a single photograph of a receipt and attach the photograph to an editable expense item**, so that there is supporting documentation for the expense item in case the physical receipt is lost.
+
+![US01.02.01_01](to do)
+***
+
+
+
+###9.EditExpenseItems###
+
+US04.06.01
+
+As a claimant, I want to **edit an expense item while changes are allowed**.
+
+US06.03.01
+
+As a claimant, I want to **delete any attached photographic receipt on an editable expense item**, so that unclear images can be re-taken.
+
+US06.04.01
+
+As a sysadmin, I want **each receipt image file to be under 65536 bytes in size**.
 
 
 ![US01.02.01_01](to do)
@@ -93,22 +126,16 @@ description here
 
 
 
-###9 To Do###
-USXX.XX.01
+###10.ViewAnExpense() and () and ()###
 
-description here
+US04.05.01
 
+As a claimant, I want to **view an expense item and its details**.
 
-![US01.02.01_01](to do)
-***
-
+US.06.02.01
 
 
-###10 To Do###
-USXX.XX.01
-
-description here
-
+US.05.01.01
 
 ![US01.02.01_01](to do)
 ***
