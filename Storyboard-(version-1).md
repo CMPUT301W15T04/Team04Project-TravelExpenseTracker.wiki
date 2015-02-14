@@ -116,6 +116,7 @@ description here
 
 
 ###11 DeleteAnExpense###
+
 US04.07.01
 
 As a claimant, I want to **delete an expense item while changes are allowed**.
@@ -127,6 +128,7 @@ As a claimant, I want to **delete an expense item while changes are allowed**.
 
 
 ###12 SubmitAClaim###
+
 US07.01.01
 
 As a claimant, I want to **submit an expense claim for approval, denoting the claim status as submitted**, with **no further changes allowed by me **to the claim information (except the tags).
@@ -137,7 +139,43 @@ As a claimant, I want to **submit an expense claim for approval, denoting the cl
 
 
 
-###13 To Do###
+###13 ClaimStatusChanged###
+
+US07.03.01
+
+As a claimant, I want **a submitted expense claim that was not approved to be denoted by a claim status of returned**, with further changes allowed by me to the claim information.
+
+
+![US01.02.01_01](to do)
+***
+
+
+
+###14 SeeFeedback###
+
+US07.05.01
+
+As a claimant, I want to **see the name of the approver and any comment(s) from the approver on a returned or approved claim**.
+
+
+![US01.02.01_01](to do)
+***
+
+
+
+###15 ViewAClaim(Approver)###
+
+US08.01.01
+
+As an approver, I want to **view a list of all the expense claims that were submitted for approval**, which have their claim status as submitted, showing for each claim: the claimant name, the starting date of travel, the destination(s) of travel, the claim status, total currency amounts, and any approver name.
+
+
+![US01.02.01_01](to do)
+***
+
+
+
+###16 To Do###
 USXX.XX.01
 
 description here
@@ -148,7 +186,7 @@ description here
 
 
 
-###14 To Do###
+###17 To Do###
 USXX.XX.01
 
 description here
@@ -159,40 +197,7 @@ description here
 
 
 
-###15 To Do###
-USXX.XX.01
-
-description here
-
-
-![US01.02.01_01](to do)
-***
-
-
-
-###To Do###
-USXX.XX.01
-
-description here
-
-
-![US01.02.01_01](to do)
-***
-
-
-
-###To Do###
-USXX.XX.01
-
-description here
-
-
-![US01.02.01_01](to do)
-***
-
-
-
-###To Do###
+###18 To Do###
 USXX.XX.01
 
 description here
