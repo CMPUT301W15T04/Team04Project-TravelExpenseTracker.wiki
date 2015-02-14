@@ -30,7 +30,7 @@
 
 [16.NameAndCommentsByApprover](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/16.NameAndCommentsByApprover)
 
-[17.ApproveAClaim](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/17.ApproveAClaim)
+[17.ApproveAClaim and add reason (US08.06.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/17.ApproveAClaim-and-add-reason-%28US08.06.01%29)
 
 [18.ViewTheApproverNameCommentsAndStatus(SentBackByApprover)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/18.ViewTheApproverNameCommentsAndStatus%28SentBackByApprover%29)
 
@@ -44,3 +44,5 @@
 [22. an approver list all the expense items for a submitted claim(US08.04.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/22.-an-approver-list-all-the-expense-items-for-a-submitted-claim%28US08.04.01%29)
 
 [23. ReturnAClaim (US08.07.01 )](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/23.-ReturnAClaim-%28US08.07.01-%29)
+
+[24. approve a submitted expense claim (US08.08.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/24.-approve-a-submitted-expense-claim-%28US08.08.01%29)
