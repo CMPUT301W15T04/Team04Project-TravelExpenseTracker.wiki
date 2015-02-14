@@ -16,7 +16,7 @@
 
 [9.EditExpenseItems（US04.06.01）](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/9.EditExpenseItems%EF%BC%88US04.06.01%EF%BC%89)
 
-[10.ViewAnExpense](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/10.ViewAnExpense)
+[10.ViewAnExpense（US04.05.01）](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/10.ViewAnExpense%EF%BC%88US04.05.01%EF%BC%89)
 
 [11.DeleteAnExpense(US04.07.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/11.DeleteAnExpense%28US04.07.01%29)
 
