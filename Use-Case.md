@@ -12,7 +12,7 @@
 
 [7.EditTagsAndDestinationinClaim(US.03.01.01 and US03.02.01 and US03.03.01:)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/7.EditTagsAndDestinationinClaim%28US.03.01.01-and-US03.02.01-and-US03.03.01:%29)
 
-[8.AddaNewExpenseItem（US04.01.01）](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/8.AddaNewExpenseItem（US04.01.01）)
+[8.AddaNewExpenseItem (US04.01.01) and (US04.01.02) and (US04.01.03) and ( US06.01.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/8.AddaNewExpenseItem-(US04.01.01)-and-(US04.01.02)-and-(US04.01.03)-and-(-US06.01.01))
 
 [9.EditExpenseItems（US04.06.01）](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/9.EditExpenseItems%EF%BC%88US04.06.01%EF%BC%89)
 
