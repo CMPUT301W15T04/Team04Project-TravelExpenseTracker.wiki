@@ -82,7 +82,7 @@ As a claimant, I want to **filter the list of expense claims by tags**, to **sho
 
 
 
-###To Do###
+###8 AddaNewExpenseItem###
 USXX.XX.01
 
 description here
