@@ -50,6 +50,7 @@ different types
 **Online**  : a state of connectivity.
 
 * [resource from wiki](https://en.wikipedia.org/wiki/Online_and_offline)
+
 # S
 
 **Sort** : Order claims by the start date of claims, from most recent("in progress" is treated as the most recent) to oldest
