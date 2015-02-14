@@ -1,6 +1,6 @@
 # A
 
-**Activities** :
+**Activities** :An activity is a single, focused thing that the user can do.[link](http://developer.android.com/reference/android/app/Activity.html)
 
 **Approver** : a person who can approve claims submitted by claimants
 
