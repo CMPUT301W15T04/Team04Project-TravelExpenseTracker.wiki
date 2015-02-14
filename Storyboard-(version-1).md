@@ -175,10 +175,14 @@ As an approver, I want to **view a list of all the expense claims that were subm
 
 
 
-###16 To Do###
-USXX.XX.01
+###16 NameAndCommentsByApprover###
 
-description here
+US08.03.01 
+
+As an approver, I want to **view all the details of a submitted expense claim**.
+
+US08.05.01
+As an approver, I want to **view any attached photographic receipt for an expense item**.
 
 
 ![US01.02.01_01](to do)
