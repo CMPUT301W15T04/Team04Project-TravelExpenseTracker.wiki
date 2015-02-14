@@ -18,7 +18,7 @@
 
 [10.ViewAnExpense](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/10.ViewAnExpense)
 
-[11.DeleteAnExpense](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/11.DeleteAnExpense)
+[11.DeleteAnExpense(US04.07.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/11.DeleteAnExpense%28US04.07.01%29)
 
 [12.SubmitAClaim(US07.01.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/12.SubmitAClaim%28US07.01.01%29)
 
