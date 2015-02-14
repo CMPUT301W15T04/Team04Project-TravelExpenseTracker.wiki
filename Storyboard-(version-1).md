@@ -190,7 +190,20 @@ As an approver, I want to **view any attached photographic receipt for an expens
 
 
 
-###17 To Do###
+###17 ApproveAClaim and add reason ###
+
+US08.06.01
+
+As an approver, I want to **add a comment to a submitted expense claim**, so that I can **explain why the claim was returned or provide accounting details for a payment**.
+
+
+![US01.02.01_01](to do)
+***
+
+
+
+###18 ViewTheApproverNameCommentsAndStatus(SentBackByApprover)###
+
 USXX.XX.01
 
 description here
@@ -201,21 +214,11 @@ description here
 
 
 
-###18 To Do###
-USXX.XX.01
+###19 SearchClaimsByTags###
 
-description here
+u03.03.01
 
-
-![US01.02.01_01](to do)
-***
-
-
-
-###To Do###
-USXX.XX.01
-
-description here
+As a claimant, I want to **filter the list of expense claims by tags**, to show only those claims that **have at least one tag matching any of a given set of one or more filter tags**.
 
 
 ![US01.02.01_01](to do)
@@ -223,11 +226,23 @@ description here
 
 
 
-###To Do###
-USXX.XX.01
+###20 As an approver cannot return or approve an expense claim for which approver is the claimant.###
 
-description here
+US08.09.01
+
+As an approver, I want to **ensure I cannot return or approve an expense claim for which I am the claimant**.
 
 
 ![US01.02.01_01](to do)
 ***
+
+###21 .ViewAClaim(Approver) sorted by starting date of travel###
+
+US08.02.01
+
+As an approver, I want the **list of submitted expense claims to be sorted by starting date of travel**, in order from oldest to most recent, so that older claims are considered first.
+
+
+![US01.02.01_01](to do)
+***
+
