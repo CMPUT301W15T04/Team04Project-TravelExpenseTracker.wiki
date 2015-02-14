@@ -4,7 +4,7 @@
 
 [3.ViewClaim](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/3.ViewClaim)
 
-[4.EditClaim](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/4.EditClaim)
+[4.EditClaim(US01.04.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/4.EditClaim-%28US01.04.01%29)
 
 [5.DeleteClaim](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/5.DeleteClaim)
 
