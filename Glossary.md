@@ -6,6 +6,8 @@
 
 **Approves** : an action from the approver. Making claims be approved/denied.
 
+[some approver and approves in University of Saskatchewan](http://www.usask.ca/fsd/resources/guidelines/travel_expense_guidelines.php)
+
 # C
 
 **Claim Status** : a status describe the claim. Also it can restrict editting if needed.
