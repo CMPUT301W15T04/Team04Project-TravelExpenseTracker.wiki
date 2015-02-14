@@ -34,6 +34,7 @@
 
 **Sort** : Order claims by the start date of claims, from most recent("in progress" is treated as the most recent) to oldest
 
+* [General sort from wiki](http://en.wikipedia.org/wiki/Sort)
 
 # T
 
