@@ -18,7 +18,7 @@ Basic Flow:
 
 3.System displayed the overview of the claim
 
-4.Clikc into the submitted Claim which create by the approver.
+4.Click into the submitted Claim which create by the approver.
 
 5.Click on the status, change to return or approve.
 
