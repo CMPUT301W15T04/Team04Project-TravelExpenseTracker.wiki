@@ -24,7 +24,7 @@
 
 [13.ClaimStatusChanged](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/13.-ClaimStatusChanged)
 
-[14.SeeFeedback](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/14.SeeFeedback)
+[14.SeeFeedback(US07.05.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/14.SeeFeedback%28US07.05.01%29)
 
 [15.ViewAClaim(Approver)(US08.01.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/15.ViewAClaim%28Approver%29-%28US08.01.01%29)
 
