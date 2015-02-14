@@ -11,6 +11,10 @@
 # C
 
 **Claim Status** : a status describe the claim. Also it can restrict editting if needed.
+* Approved : Can not change any details and status, can change tags, be converted by approver.
+* Submitted : Can not change any details, but tag and status can be changed. Be set by Claimant
+* Returned : Can change anything, be converted by approver.
+* Progressed : The starting status of any Claims.
 
 **Claimant** : a person who makes a claim with detailed information
 
