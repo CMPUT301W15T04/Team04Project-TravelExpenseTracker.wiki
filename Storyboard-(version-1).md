@@ -134,8 +134,11 @@ As a claimant, I want to **view an expense item and its details**.
 
 US.06.02.01
 
+As a claimant, I want to **view any attached photographic receipt for an expense item**.
 
 US.05.01.01
+
+As a claimant, I want to **list all the expense items for a claim, in order of entry, showing for each expense item**: the date the expense was incurred, the category, the textual description, amount spent, unit of currency, whether there is a photographic receipt, and incompleteness indicator.
 
 ![US01.02.01_01](to do)
 ***
@@ -229,11 +232,11 @@ As an approver, I want to **add a comment to a submitted expense claim**, so tha
 
 
 
-###18 ViewTheApproverNameCommentsAndStatus(SentBackByApprover)###
+###18.ViewTheApproverNameCommentsAndStatus(SentBackByApprover)###
 
-USXX.XX.01
+US07.05.01
 
-description here
+As a claimant, I want to **see the name of the approver and any comment(s) from the approver on a returned or approved claim**.
 
 
 ![US01.02.01_01](to do)
