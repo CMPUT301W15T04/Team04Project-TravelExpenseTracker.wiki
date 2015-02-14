@@ -24,7 +24,15 @@
 
 * Travel Claim from University of Saskatchewan[link](http://www.usask.ca/fsd/resources/forms/unifi_travel_claim.pdf)
 
-
+**Currency** :  [A generally accepted form of money, including coins and paper notes, which is issued by a government and circulated within an economy. ](http://www.investopedia.com/terms/c/currency.asp)
+different types
+* CAD
+* USD
+* EUR
+* GBP
+* CHF
+* JPY
+* CNY
 
 # M
 
