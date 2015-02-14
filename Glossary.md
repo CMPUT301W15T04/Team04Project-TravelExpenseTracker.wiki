@@ -18,7 +18,7 @@
 
 **Claim** : a request from use which catains detailed information for approval by the approver.
 
-*Travel Claim from University of Saskatchewan[link](http://www.usask.ca/fsd/resources/forms/unifi_travel_claim.pdf)
+* Travel Claim from University of Saskatchewan[link](http://www.usask.ca/fsd/resources/forms/unifi_travel_claim.pdf)
 
 
 
