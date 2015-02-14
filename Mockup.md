@@ -7,9 +7,11 @@
 
 ![AddEditClaim](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/blob/master/doc/MockUps/Screens/AddEditClaim.png)
 
-![AddEditExpense](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/blob/master/doc/MockUps/Screens/AddEditExpense.png)
+![Search](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/blob/master/doc/MockUps/Screens/Search.png)
 
 ![Claim](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/blob/master/doc/MockUps/Screens/Claim.png)
+
+![AddEditExpense](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/blob/master/doc/MockUps/Screens/AddEditExpense.png)
 
 ![Claim_Detail_Dialog_Appover](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/blob/master/doc/MockUps/Screens/Claim_Detail_Dialog_Appover.png)
 
