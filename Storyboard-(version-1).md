@@ -246,3 +246,55 @@ As an approver, I want the **list of submitted expense claims to be sorted by st
 ![US01.02.01_01](to do)
 ***
 
+###22. an approver list all the expense items for a submitted claim###
+
+US08.04.01
+
+As an approver, I want to **list all the expense items for a submitted claim**, in order of entry, **showing for each expense item**: the date the expense was incurred, the category, the textual description, amount spent, unit of currency, and whether there is a photographic receipt.
+
+
+![US01.02.01_01](to do)
+***
+
+###23. ReturnAClaim ###
+
+US08.07.01 
+
+As an approver, I want to **return a submitted expense claim that was not approved***, **denoting the claim status as returned and setting my name as the approver for the expense claim**.
+
+
+![US01.02.01_01](to do)
+***
+
+###24. approve a submitted expense claim ###
+
+US08.08.01
+
+As an approver, I want to **approve a submitted expense claim that was approved**, **denoting the claim status as approved and setting my name as the approver for the expense claim**.
+
+
+![US01.02.01_01](to do)
+
+
+###25 Add a photograph to an editable expense item as the receipt ###
+
+US06.01.01
+
+As a claimant, I want to optionally **take a single photograph of a receipt and attach the photograph to an editable expense item**, so that **there is supporting documentation for the expense item in case the physical receipt is lost**.
+
+
+![US01.02.01_01](to do)
+
+***
+
+
+###25 Add a photograph to an editable expense item as the receipt ###
+
+US06.01.01
+
+As a claimant, I want to optionally **take a single photograph of a receipt and attach the photograph to an editable expense item**, so that **there is supporting documentation for the expense item in case the physical receipt is lost**.
+
+
+![US01.02.01_01](to do)
+
+***
