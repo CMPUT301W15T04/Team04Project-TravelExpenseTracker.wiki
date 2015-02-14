@@ -43,7 +43,7 @@
 
 # U
 
-**User** : a person who uses this application
+**User** : a person who uses this application [source from wiki](http://en.wikipedia.org/wiki/User_%28computing%29)
 
 
 
