@@ -8,7 +8,7 @@
 
 [5.DeleteClaim(US01.05.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/5.DeleteClaim%28US01.05.01%29)
 
-[6.AddTagsInClaim（US03.01.01）](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/6.AddTagsInClaim)
+[6.AddTagsInClaim（US03.01.01）](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/6.AddTagsInClaim%EF%BC%88US03.01.01%EF%BC%89)
 
 [7.EditTagsAndDestinationinClaim(US.03.01.01 and US03.02.01 and US03.03.01:)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/7.EditTagsAndDestinationinClaim%28US.03.01.01-and-US03.02.01-and-US03.03.01:%29)
 
