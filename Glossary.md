@@ -16,6 +16,8 @@
 
 **Claim** : a request from use which catains detailed information for approval by the approver.
 
+* Individual claiming allowable travel expenses (that have been or will be incurred during official travel status) [link](http://f2.washington.edu/fm/travel/glossary)
+
 # M
 
 **MainActivity** : need to be updated.
