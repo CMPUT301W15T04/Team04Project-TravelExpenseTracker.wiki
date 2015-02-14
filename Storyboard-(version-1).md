@@ -288,11 +288,11 @@ As a claimant, I want to optionally **take a single photograph of a receipt and 
 ***
 
 
-###25 Add a photograph to an editable expense item as the receipt ###
+###26. View The Details Of The Item()###
 
-US06.01.01
+US.05.01.01
 
-As a claimant, I want to optionally **take a single photograph of a receipt and attach the photograph to an editable expense item**, so that **there is supporting documentation for the expense item in case the physical receipt is lost**.
+As a claimant, I want to **list all the expense items for a claim, in order of entry, showing for each expense item**: the date the expense was incurred, the category, the textual description, amount spent, unit of currency, whether there is a photographic receipt, and incompleteness indicator.
 
 
 ![US01.02.01_01](to do)
