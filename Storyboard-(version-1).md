@@ -37,7 +37,7 @@ US01.04.01
 As a claimant, I want to **edit an expense claim while changes are allowed**.
 
 
-![US01.02.01_01](to do)
+![US01.04.01](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/blob/master/doc/Storyboard/04.png)
 ***
 
 
@@ -48,7 +48,7 @@ US01.05.01
 As a claimant, I want to **delete an expense claim while changes are allowed**.
 
 
-![US01.02.01_01](to do)
+![US01.05.01](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/blob/master/doc/Storyboard/05.png)
 ***
 
 
