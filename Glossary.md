@@ -34,6 +34,8 @@ different types
 * JPY
 * CNY
 
+**Category**  [different type of item resource from The Best-Run Businesses Run SAP](http://help.sap.com/saphelp_erp60_sp/helpdata/en/dd/55fb13545a11d1a7020000e829fd11/content.htm)
+
 # M
 
 **MainActivity** : need to be updated.
