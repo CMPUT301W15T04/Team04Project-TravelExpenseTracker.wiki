@@ -65,3 +65,5 @@
 [32 Approver view An Expense Receipt (US08.05.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/32-Approver-view-An-Expense-Receipt-%28US08.05.01%29)
 
 [33.list all claims (US02.01.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/%28list-all--claims%29US02.01.01)
+
+[Sort Claims(US02.02.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/sort-list-%28US02.02.01%29)
