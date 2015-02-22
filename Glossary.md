@@ -63,6 +63,9 @@ different types
 
 **TravelExpenseTracker**: the name of this application ([see license here](License))
 
+**Travel**: Travel is the movement of people between relatively distant geographical locations, and can involve travel by foot, bicycle, automobile, train, boat, airplane, or other means, with or without luggage, and can be one way or round trip.[1][2] Travel can also include relatively short stays between successive movements.[reference from wiki](http://en.wikipedia.org/wiki/Travel)
+
+
 # U
 
 **User** : a person who uses this application [source from wiki](http://en.wikipedia.org/wiki/User_%28computing%29)
