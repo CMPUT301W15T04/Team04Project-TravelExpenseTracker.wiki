@@ -55,3 +55,5 @@
 [27.NoEmptyElement(US07.02.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/27.NoEmptyElement(US07.02.01))
 
 [28 viewAnExpensReceipt US.06.02.01](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/28-viewAnExpensReceipt-US.06.02.01)
+
+[29 edit Expense Item Receipt (US06.03.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/29-edit-Expense-Item-Receipt-(US06.03.01))
