@@ -15,7 +15,8 @@
 [7.addTagsClaim(US.03.01.01)]
 (https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/7.addTagsClaim(US.03.01.01))
 
-[8.AddaNewExpenseItem (US04.01.01) and (US04.01.02) and (US04.01.03) and ( US06.01.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/8.AddaNewExpenseItem-(US04.01.01)-and-(US04.01.02)-and-(US04.01.03)-and-(-US06.01.01))
+[8.SetCurrencyOfAnExpenseItem (US04.03.01)]
+(https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/8.SetCurrencyOfAnExpenseItem-(US04.03.01))
 
 [8.AddANewExpenseItem (US04.01.01)]
 (https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/8.AddANewExpenseItem-(US04.01.01))
