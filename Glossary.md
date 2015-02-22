@@ -59,7 +59,7 @@ different types
 
 # T
 
-**Tag** : a descriptive word or phrase applied to a person, group, organization, etc., as a label or means of identification; epithet.
+**Tag** : a descriptive word or phrase applied to a person, group, organization, etc., as a label or means of identification; epithet.[tag](http://en.wikipedia.org/wiki/Tag)
 
 **TravelExpenseTracker**: the name of this application ([see license here](License))
 
