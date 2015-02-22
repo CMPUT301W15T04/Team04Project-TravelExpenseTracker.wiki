@@ -59,3 +59,5 @@
 [29 edit Expense Item Receipt (US06.03.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/29-edit-Expense-Item-Receipt-(US06.03.01))
 
 [30 photo size limited ( US06.04.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/30-photo-size-limited-(-US06.04.01))
+
+[31 add New Expense Item receipt (US06.01.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/31-add-New-Expense-Item-receipt-%28US06.01.01%29)
