@@ -66,4 +66,4 @@
 
 [33.list all claims (US02.01.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/%28list-all--claims%29US02.01.01)
 
-[Sort Claims(US02.02.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/sort-list-%28US02.02.01%29)
+[34.Sort Claims(US02.02.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/sort-list-%28US02.02.01%29)
