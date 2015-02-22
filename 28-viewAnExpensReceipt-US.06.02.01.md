@@ -1,14 +1,14 @@
-Use Case Name: viewAnExpense
+Use Case Name: viewAnExpensReceipt
 
 Participating Actors: claimant
 
-Goal: the details of an expense item is displayed on a dialog
+Goal: the receipt of an expense item is displayed on a dialog
 
 Trigger:claimant click the saved expense item 
 
 Precondition: claimant knows which claim he wants to view and which item he wants to view
 
-Postcondition: On success, expense item's details are displayed.
+Postcondition: On success, expense item's receipt is displayed.
 
 Basic Flow:
 
@@ -24,7 +24,7 @@ Basic Flow:
 
        5. Claimant clicks the expense item he wants to view
 
-       6. System displays the expense detail on a dialog.
+       6. System displays the expense receipt on a dialog.
 
        7. If Claimant click on the area that not belongs to a dialog, jump to 3.
 
