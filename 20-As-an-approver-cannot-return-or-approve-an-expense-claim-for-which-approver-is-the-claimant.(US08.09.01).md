@@ -35,7 +35,7 @@ Exceptions:
    1.0  If the person's name is empty.
         -1.1 system asks claimant to enter a complete name
 
-Test case for US08.09.01 added 2015-02-12[link to java](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/blob/master/CMPUT301W15T04Team04ProjectTest/src/ca/ualberta/cs/cmput301w15t04team04project/test/Items_Receipts_Test.java)
+Test case for US08.09.01 added 2015-02-12[link to java](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/blob/master/CMPUT301W15T04Team04ProjectTest/src/ca/ualberta/cs/cmput301w15t04team04project/test/Appoval_Test.java)
 
 	public void claimantCanNotChangeClaimStatusTest(){
 		String name = "J";
