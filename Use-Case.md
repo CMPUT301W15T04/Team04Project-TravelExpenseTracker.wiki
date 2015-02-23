@@ -72,7 +72,7 @@
 
 [34. ApproveAClaimAndAddReason (US08.06.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/34.-ApproveAClaimAndAddReason-%28US08.06.01%29)
 
-[35. ReturnAClaim (US08.07.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/23.-ReturnAClaim-%28US08.07.01-%29)
+[35. ReturnAClaim (US08.07.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/35.-ReturnAClaim-%28US08.07.01%29)
 
 [36. approve a submitted expense claim (US08.08.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/24.-approve-a-submitted-expense-claim-%28US08.08.01%29)
 
