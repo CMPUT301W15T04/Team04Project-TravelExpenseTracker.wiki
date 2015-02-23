@@ -74,7 +74,7 @@
 
 [35. ReturnAClaim (US08.07.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/35.-ReturnAClaim-%28US08.07.01%29)
 
-[36. approve a submitted expense claim (US08.08.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/24.-approve-a-submitted-expense-claim-%28US08.08.01%29)
+[36. ApproveASubmittedExpenseClaim (US08.08.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/36.-ApproveASubmittedExpenseClaim-%28US08.08.01%29)
 
 [37. As an approver cannot return or approve an expense claim for which approver is the claimant. (US08.09.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/20-As-an-approver-cannot-return-or-approve-an-expense-claim-for-which-approver-is-the-claimant.%28US08.09.01%29)
 
