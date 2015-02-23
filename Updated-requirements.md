@@ -15,4 +15,21 @@ However, the triggers mentioned are more user interface design dependent than th
 
 --------------------------------------------------------
 
- 
+ **by Joshua Campbell -  20 February 2015**
+
+
+* Some use cases missing...
+* Some tests test model only. There are a few UI tests but they seem
+incomplete. Please add acceptance tests (UI tests) that follow the
+Requirements.
+* Some tests do not follow the use case, or only test 1 step.
+* Please put your code into a testing project with .java files.
+
+
+* Need to assign individual team members and individual start/end
+dates to each use case!
+
+
+* Some items missing citations.
+* Some domain terms missing (such as: travel). Please read over your
+requirement specification looking for nouns which need to be defined.
