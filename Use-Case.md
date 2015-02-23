@@ -80,7 +80,7 @@
 
 [35.Data-saved(US01.06.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/Data-saved(US01.06.01))
 
-[36.addTagsClaim(US.09.01.01)]
+[36.PushWhenWifiOn(US.09.01.01)]
 (https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/36.PushWhenWifiOn(US.09.01.01))
 
 
