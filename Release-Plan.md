@@ -60,7 +60,7 @@ Project part 4 starts.
 All the functions should be finished(excluding tags and destinations) and tested offline.
 No implementaion for storage.
 
-**All the parts are basically discuss and design together but mainly responsed by the following assignment.**
+**All the parts are basically discussed and designed together but mainly responsed by the following assignment. US with * means this US won't be coded or completely coded.**
 
 US01 & US02 & US09:
 
