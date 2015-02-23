@@ -50,7 +50,7 @@
 
 [23. PhotoSizeLimited (US06.04.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/23.-PhotoSizeLimited-%28US06.04.01%29)
 
-[24. SubmitAClaim (US07.01.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/12.SubmitAClaim%28US07.01.01%29)
+[24. SubmitAClaim (US07.01.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/24.-SubmitAClaim-%28US07.01.01%29)
 
 [25. NoEmptyElement (US07.02.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/27.NoEmptyElement(US07.02.01))
 
