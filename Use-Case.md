@@ -66,7 +66,7 @@
 
 [31. NameAndCommentsByApprover (US08.03.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/31.-NameAndCommentsByApprover-%28US08.03.01%29)
 
-[32. AnApproverListAllTheExpenseItemsForASubmittedClaim (US08.04.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/22.-an-approver-list-all-the-expense-items-for-a-submitted-claim%28US08.04.01%29)
+[32. AnApproverListAllTheExpenseItemsForASubmittedClaim (US08.04.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/32.-AnApproverListAllTheExpenseItemsForASubmittedClaim-%28US08.04.01%29)
 
 [33. ApproverViewAnExpenseReceipt (US08.05.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/32-Approver-view-An-Expense-Receipt-%28US08.05.01%29)
 
