@@ -81,7 +81,7 @@
 [38.DataSaved (US01.06.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/Data-saved(US01.06.01))
 
 [39.PushWhenWifiOn (US.09.01.01)]
-(https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/36.PushWhenWifiOn(US.09.01.01))
+(https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/39.PushWhenWifiOn(US.09.01.01))
 
 
 
