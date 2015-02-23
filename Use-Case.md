@@ -31,7 +31,7 @@
 (https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/8.SetCurrencyOfAnExpenseItem-(US04.03.01))
 
 [10.ViewAnExpense(US04.05.01)]
-(https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/10.ViewAnExpense%28US04.05.01%29）
+(https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/10.ViewAnExpense(US04.05.01)）
 
 [9.EditExpenseItems (US04.06.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/9.EditExpenseItems-%28US04.06.01%29)
 
