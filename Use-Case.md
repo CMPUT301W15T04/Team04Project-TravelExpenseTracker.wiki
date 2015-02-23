@@ -14,10 +14,8 @@
 
 [6.AddTagsInClaim（US03.01.01）](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/6.AddTagsInClaim%EF%BC%88US03.01.01%EF%BC%89)
 
-[7.EditTagsAndDestinationinClaim(US.03.01.01 and US03.02.01 and US03.03.01:)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/7.EditTagsAndDestinationinClaim%28US.03.01.01-and-US03.02.01-and-US03.03.01:%29)
-
-[7.addTagsClaim(US.03.01.01)]
-(https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/7.addTagsClaim(US.03.01.01))
+[7.EditTagsAndDestinationinClaim(US03.02.01)]
+(https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/7.EditTagsAndDestinationinClaim%28US.03.01.01-and-US03.02.01-and-US03.03.01:%29)
 
 [19.SearchClaimsByTags(u03.03.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/19.SearchClaimsByTags%28U03.03.01%29)
 
@@ -79,7 +77,8 @@
 
 [35.Data-saved(US01.06.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/Data-saved(US01.06.01))
 
-
+[36.addTagsClaim(US.09.01.01)]
+(https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/36.PushWhenWifiOn(US.09.01.01))
 
 
 
