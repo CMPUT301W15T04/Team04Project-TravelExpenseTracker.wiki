@@ -64,7 +64,7 @@
 
 [30. ViewAClaim(Approver) sorted by starting date of travel (US08.02.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/30.-ViewAClaim%28Approver%29-sorted-by-starting-date-of-travel-%28US08.02.01%29)
 
-[31. NameAndCommentsByApprover (US08.03.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/16.NameAndCommentsByApprover-%28US08.03.01%29)
+[31. NameAndCommentsByApprover (US08.03.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/31.-NameAndCommentsByApprover-%28US08.03.01%29)
 
 [32. AnApproverListAllTheExpenseItemsForASubmittedClaim (US08.04.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/22.-an-approver-list-all-the-expense-items-for-a-submitted-claim%28US08.04.01%29)
 
