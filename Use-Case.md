@@ -48,7 +48,7 @@
 
 [22. EditExpenseItemReceipt (US06.03.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/22.-EditExpenseItemReceipt-%28US06.03.01%29)
 
-[23. PhotoSizeLimited (US06.04.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/30-photo-size-limited-(-US06.04.01))
+[23. PhotoSizeLimited (US06.04.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/23.-PhotoSizeLimited-%28US06.04.01%29)
 
 [24. SubmitAClaim (US07.01.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/12.SubmitAClaim%28US07.01.01%29)
 
