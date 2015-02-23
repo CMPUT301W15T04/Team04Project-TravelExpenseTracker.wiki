@@ -78,7 +78,7 @@
 
 [37. As an approver cannot return or approve an expense claim for which approver is the claimant. (US08.09.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/37.-As-an-approver-cannot-return-or-approve-an-expense-claim-for-which-approver-is-the-claimant.-%28US08.09.01%29)
 
-[38.DataSaved (US01.06.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/Data-saved(US01.06.01))
+[38.DataSaved (US01.06.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/38.DataSaved-%28US01.06.01%29)
 
 [39.PushWhenWifiOn (US.09.01.01)]
 (https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/39.PushWhenWifiOn(US.09.01.01))
