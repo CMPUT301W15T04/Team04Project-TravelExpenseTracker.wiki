@@ -56,9 +56,11 @@ Project part 3 ends.
 **Feb 23:**
 Project part 4 starts.
 
-**Feb 23 ~ Mar 01:**
+**Feb 23 ~ Mar 10:**
 All the functions should be finished(excluding tags and destinations) and tested offline.
 No implementaion for storage.
+
+**All the parts are basically discuss and design together but mainly responsed by the following assignment.**
 
 US01 & US02 & US09:
 
@@ -81,7 +83,7 @@ As a claimant, I want to edit an expense claim while changes are allowed.
 US01.05.01
 As a claimant, I want to delete an expense claim while changes are allowed.
 
-US01.06.01
+*US01.06.01
 As a claimant, I want entered information to be remembered, so that I do not lose data.
 
 Expense Claims / Listing
@@ -89,7 +91,7 @@ Expense Claims / Listing
 US02.01.01
 As a claimant, I want to list all my expense claims, showing for each claim: the starting date of travel, the destination(s) of travel, the claim status, tags, and total currency amounts.
 
-US02.02.01
+*US02.02.01
 As a claimant, I want the list of expense claims to be sorted by starting date of travel, in order from most recent to oldest, so that ongoing or recent travel expenses are quickly accessible.
 
 US03 & US04 & US05:
@@ -101,10 +103,10 @@ Expense Claims / Tags
 US03.01.01 updated 2015-02-09
 As a claimant, I want to give an expense claim one zero or more alphanumeric tags, so that claims can be organized by me into groups.
 
-US03.02.01
+*US03.02.01
 As a claimant, I want to manage my personal use of tags by listing the available tags, adding a tag, renaming a tag, and deleting a tag.
 
-US03.03.01
+*US03.03.01
 As a claimant, I want to filter the list of expense claims by tags, to show only those claims that have at least one tag matching any of a given set of one or more filter tags.
 
 Expense Items / Overall
@@ -118,7 +120,7 @@ As a claimant, I want the category for an expense item to be one of air fare, gr
 US04.03.01
 As a claimant, I want the currency for an expense amount to be one of CAD, USD, EUR, GBP, CHF, JPY, or CNY.
 
-US04.04.01
+*US04.04.01
 As a claimant, I want to manually flag an expense item with an incompleteness indicator, even if all item fields have values, so that I am reminded that the item needs further editing.
 
 US04.05.01
@@ -130,7 +132,7 @@ As a claimant, I want to edit an expense item while changes are allowed.
 US04.07.01
 As a claimant, I want to delete an expense item while changes are allowed.
 
-US04.08.01
+*US04.08.01
 As a claimant, I want the entry of an expense item to have minimal required navigation in the user interface.
 
 Expense Items / Listing
@@ -150,7 +152,7 @@ As a claimant, I want to optionally take a single photograph of a receipt and at
 US06.02.01
 As a claimant, I want to view any attached photographic receipt for an expense item.
 
-US06.03.01
+*US06.03.01
 As a claimant, I want to delete any attached photographic receipt on an editable expense item, so that unclear images can be re-taken.
 
 US06.04.01
@@ -164,13 +166,13 @@ As a claimant, I want to submit an expense claim for approval, denoting the clai
 US07.02.01
 As a claimant, I want a visual warning when trying to submit an expense claim when there are fields with missing values or there are any incompleteness indicators on the expense items.
 
-US07.03.01
+*US07.03.01
 As a claimant, I want a submitted expense claim that was not approved to be denoted by a claim status of returned, with further changes allowed by me to the claim information.
 
 US07.04.01
 As a claimant, I want a submitted expense claim that was approved to be denoted by a claim status of approved, with no further changes allowed by me to the claim information (except the tags).
 
-US07.05.01
+*US07.05.01
 As a claimant, I want to see the name of the approver and any comment(s) from the approver on a returned or approved claim.
 
 Expense Claims / Approval
@@ -187,16 +189,16 @@ As an approver, I want to view all the details of a submitted expense claim.
 US08.04.01
 As an approver, I want to list all the expense items for a submitted claim, in order of entry, showing for each expense item: the date the expense was incurred, the category, the textual description, amount spent, unit of currency, and whether there is a photographic receipt.
 
-US08.05.01
+*US08.05.01
 As an approver, I want to view any attached photographic receipt for an expense item.
 
-US08.06.01
+*US08.06.01
 As an approver, I want to add a comment to a submitted expense claim, so that I can explain why the claim was returned or provide accounting details for a payment.
 
-US08.07.01
+*US08.07.01
 As an approver, I want to return a submitted expense claim that was not approved, denoting the claim status as returned and setting my name as the approver for the expense claim.
 
-US08.08.01
+*US08.08.01
 As an approver, I want to approve a submitted expense claim that was approved, denoting the claim status as approved and setting my name as the approver for the expense claim.
 
 US08.09.01 added 2015-02-12
@@ -204,11 +206,12 @@ As an approver, I want to ensure I cannot return or approve an expense claim for
 
 Expense Claims / Offline
 
-US09.01.01
+*US09.01.01
 As a claimant, I want to make and work on expense claims and items while offline, and push application and expense information online once I get connectivity.
 
 
-**Mar 02 ~ Mar 16:**
+**Mar 10 ~ Mar 16:**
+
 Debugging. Optimize the code. Check the coding style and comments.
 Implementing the storage feature which can make the data be pesistence, this part will base on Gson(By Chenrui)
 Implementing the tags and destinations feature.
