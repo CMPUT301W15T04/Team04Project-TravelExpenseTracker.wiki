@@ -36,7 +36,7 @@
 
 [16. EditExpenseItems (US04.06.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/16.-EditExpenseItems-%28US04.06.01%29)
 
-[17. DeleteAnExpense (US04.07.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/11.DeleteAnExpense%28US04.07.01%29)
+[17. DeleteAnExpense (US04.07.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/17.-DeleteAnExpense-%28US04.07.01%29)
 
 [18. ViewTheDetailsOfTheItem (US.05.01.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/18.-View-The-Details-Of-The-Item%28US.05.01.01%29)
 
