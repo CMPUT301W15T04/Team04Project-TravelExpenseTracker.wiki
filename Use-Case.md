@@ -42,7 +42,7 @@
 
 [19. AddNewExpenseItemReceipt (US06.01.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/31-add-New-Expense-Item-receipt-%28US06.01.01%29)
 
-[20. Add a photograph to an editable expense item as the receipt (US06.01.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/25.-Add-a-photograph-to-an-editable-expense-item-as-the-receipt-%28US06.01.01%29)
+[20. Add a photograph to an editable expense item as the receipt (US06.01.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/20.-Add-a-photograph-to-an-editable-expense-item-as-the-receipt-%28US06.01.01%29)
 
 [21. ViewAnExpensReceipt (US.06.02.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/28-viewAnExpensReceipt-US.06.02.01)
 
