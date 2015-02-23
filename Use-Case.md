@@ -52,7 +52,7 @@
 
 [24. SubmitAClaim (US07.01.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/24.-SubmitAClaim-%28US07.01.01%29)
 
-[25. NoEmptyElement (US07.02.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/27.NoEmptyElement(US07.02.01))
+[25. NoEmptyElement (US07.02.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/25.-NoEmptyElement-%28US07.02.01%29)
 
 [26. ClaimReturned (US07.03.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/13.-ClaimStatusChanged(US07.03.01)(US07.04.01))
 
