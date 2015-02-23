@@ -20,7 +20,7 @@
 [10. SearchClaimsByTags (US03.03.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/10.-SearchClaimsByTags-%28US03.03.01%29)
 
 [11. AddANewExpenseItem (US04.01.01)]
-(https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/8.AddANewExpenseItem-(US04.01.01))
+(https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/11.-AddANewExpenseItem-%28US04.01.01%29)
 
 [12. CategoryAnExpenseItem (US04.02.01)]
 (https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/8.CategoryAnExpenseItem-(US04.02.01))
