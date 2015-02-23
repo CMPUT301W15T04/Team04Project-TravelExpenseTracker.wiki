@@ -26,6 +26,7 @@
 
 [8.CategoryAnExpenseItem (US04.02.01)]
 (https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/8.CategoryAnExpenseItem-(US04.02.01))
+
 [8.SetCurrencyOfAnExpenseItem (US04.03.01)]
 (https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/8.SetCurrencyOfAnExpenseItem-(US04.03.01))
 
