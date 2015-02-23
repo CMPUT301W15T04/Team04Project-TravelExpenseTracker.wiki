@@ -4,11 +4,11 @@
 
 [3. ViewClaim（US01.03.01）](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/3.-ViewClaim%EF%BC%88US01.03.01%EF%BC%89)
 
-[4. EditClaim (US01.04.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/4.EditClaim-%28US01.04.01%29)
+[4. EditClaim (US01.04.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/4.-EditClaim-%28US01.04.01%29)
 
-[5. DeleteClaim (US01.05.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/5.DeleteClaim%28US01.05.01%29)
+[5. DeleteClaim (US01.05.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/5.-DeleteClaim-%28US01.05.01%29)
 
-[6. ListAllClaims (US02.01.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/6.-ListAllClaims-(US02.01.01))
+[6. ListAllClaims (US02.01.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/6.-ListAllClaims-%28US02.01.01%29)
 
 [7. SortClaims (US02.02.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/7.-SortClaims-(US02.02.01))
 
