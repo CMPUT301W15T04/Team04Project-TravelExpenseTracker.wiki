@@ -32,7 +32,7 @@
 (https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/14.-FlagAnExpenseItemAsIncompleted-%28US04.04.01%29)
 
 [15. ViewAnExpense (US04.05.01)]
-(https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/10.ViewAnExpense(US04.05.01))
+(https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/15.-ViewAnExpense-%28US04.05.01%29)
 
 [16. EditExpenseItems (US04.06.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/9.EditExpenseItems-%28US04.06.01%29)
 
