@@ -29,7 +29,7 @@
 (https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/8.SetCurrencyOfAnExpenseItem-(US04.03.01))
 
 [37. FlagAnExpenseItemAsIncompleted (US04.04.01)]
-()
+(https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/37.-FlagAnExpenseItemAsIncompleted-(US04.04.01))
 
 [10.ViewAnExpense(US04.05.01)]
 (https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/10.ViewAnExpense(US04.05.01))
