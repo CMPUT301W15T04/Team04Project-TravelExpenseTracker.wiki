@@ -54,11 +54,11 @@
 
 [27.NoEmptyElement(US07.02.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/27.NoEmptyElement(US07.02.01))
 
-[13. ClaimStatusChanged(US07.03.01)(US07.04.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/13.-ClaimStatusChanged(US07.03.01)(US07.04.01))
+[13. ClaimReturned(US07.03.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/13.-ClaimStatusChanged(US07.03.01)(US07.04.01))
+
+[18. ClaimApproved(US07.04.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/18.ViewTheApproverNameCommentsAndStatus(SentBackByApprover)--(US07.05.01))
 
 [14.SeeFeedback(US07.05.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/14.SeeFeedback%28US07.05.01%29)
-
-[18.ViewTheApproverNameCommentsAndStatus(SentBackByApprover)(US07.05.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/18.ViewTheApproverNameCommentsAndStatus(SentBackByApprover)--(US07.05.01))
 
 [15.ViewAClaim(Approver)(US08.01.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/15.ViewAClaim%28Approver%29-%28US08.01.01%29)
 
