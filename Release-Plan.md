@@ -213,13 +213,20 @@ As a claimant, I want to make and work on expense claims and items while offline
 **Mar 10 ~ Mar 16:**
 
 Debugging. Optimize the code. Check the coding style and comments. (Ji Yang, Yang Zhang)
+
 Implementing the storage feature which can make the data be pesistence, this part will base on Gson(By Chenrui)
+
 Implementing the tags and destinations feature. (Ji Yang, Yang Zhang)
+
 UML motified (Youdong Ma, Weijie Sun)
+
 Test Case motified especially the UI test. (Youdong Ma, Weijie Sun)
+
 Layout design (Yufei Zhang, Youdong Ma)
+
 Activity design (Yufei Zhong, Youdong Ma)
-release plan (Weijie Sun)
+
+Release plan (Weijie Sun)
 
 
 
