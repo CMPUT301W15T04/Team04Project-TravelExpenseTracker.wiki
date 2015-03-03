@@ -33,3 +33,13 @@ dates to each use case!
 * Some items missing citations.
 * Some domain terms missing (such as: travel). Please read over your
 requirement specification looking for nouns which need to be defined.
+
+--------------------------------------------------------
+
+**by Joshua Campbell -  3 March 2015**
+
+*It doesn't make sense why you have the same routines twice in both the
+model and controller. For example, you have addItem() in both the
+controller and the claim model.
+
+*You are still missing some multiplicities.
