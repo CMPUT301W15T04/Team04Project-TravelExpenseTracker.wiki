@@ -212,6 +212,17 @@ As a claimant, I want to make and work on expense claims and items while offline
 
 **Mar 10 ~ Mar 16:**
 
+## Ji Yang
+*1
+
+Debugging. Optimize the code. Check the coding style and comments. 
+
+*2
+
+Implementing the tags and destinations feature. 
+
+## Yang Zhang
+
 Debugging. Optimize the code. Check the coding style and comments. (Ji Yang, Yang Zhang)
 
 Implementing the storage feature which can make the data be pesistence, this part will base on Gson(By Chenrui)
