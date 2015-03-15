@@ -1,0 +1,1 @@
+The part of myClaimcontroller MaiController oneClaimController OneClaimActivity myClaimAcitivity EditClaimActivity EditItemAcitivity FragmentEditClaim1 & 2 and itemlistAdapter under chenrui's teach
