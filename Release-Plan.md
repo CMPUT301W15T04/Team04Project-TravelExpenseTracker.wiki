@@ -310,6 +310,6 @@ Activity design (Yufei Zhong, Youdong Ma)
 
 **Mar 16:**
 Project part 4 ends.
-
+[Link to Release Plan(Project 4)](https://raw.githubusercontent.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/master/doc/ReleasePlanForProjectPart4-1.png)
 **=====================**
 
