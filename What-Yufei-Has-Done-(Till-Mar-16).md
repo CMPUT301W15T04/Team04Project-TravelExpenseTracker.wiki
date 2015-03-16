@@ -11,3 +11,22 @@ So far, I have done the following things:
 9. I updated the activity_main.xml and the fragments for them. Also I added the coo-responding codes for them.
 10. I edit OneClaimActivity, claimDetailActivity, claimDetailActivityA, ItemDetailActivity, and ItemDetailActivityA and let the test name can be shown on each of four show_xx_detial dialog respectively.
 11. I add some of the javadoc
+
+Youdong :
+
+ClaimListAdapter
+
+NetworkChecker
+
+Test07
+
+MylocalClaimListController
+
+
+SuperListView
+
+MainActivity
+
+MylocalClaimListManager
+
+CLManager
