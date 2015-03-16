@@ -15,7 +15,7 @@ Hope this wiki give you a brief introduction about our application.
 
 [Release Plan](Release Plan)
 
-[UML](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/blob/master/doc/UMLs/I_AM_A_UML.png)
+[UML](https://raw.githubusercontent.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/master/doc/UMLs/I_AM_A_UML.png)
 
 [Sequence Diagram](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/tree/master/doc/Sequence%20Diagrams)
 
