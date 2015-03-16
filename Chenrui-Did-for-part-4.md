@@ -1,8 +1,11 @@
 finish SignInManager
 finish SignInController
 add currency to model
+
 modify User class
+
 add logout method to MainController
+
 complete claimListAdapter
 complete itemListAdapter
 modify oneClaim Layout
