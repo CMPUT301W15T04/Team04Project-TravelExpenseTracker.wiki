@@ -13,7 +13,7 @@
 [7. SortClaims (US02.02.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/7.-SortClaims-(US02.02.01))
 
 [8. AddTagsInClaim（US03.01.01)] 
-(https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/8.-AddTagsInClaim%EF%BC%88US03.01.01)
+(https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/8.-AddTagsInClaim%EF%BC%88US03.01.01))
 
 [9. EditTagsAndDestinationinClaim (US03.02.01)]
 (https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/9.-EditTagsAndDestinationinClaim-%28US03.02.01%29)
