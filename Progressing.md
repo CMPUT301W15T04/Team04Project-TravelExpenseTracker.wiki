@@ -12,3 +12,26 @@ US01.05.01 done
 
 US01.06.01 done
 
+US01.07.01  destination should be  attached with a geolocation 
+
+US02.01.01 destination(s) are not shown on the list
+
+US02.02.01 done 
+
+US02.03.01  claims have each claim color code by the distance of its first destination geolocation to home geolocation
+
+US03.01.01 done
+
+US03.02.01 manage personal use of tags 
+
+US03.03.01 filter the list of expense claims by tags (crushed when search)
+
+US04.01.01 done
+
+US04.03.01 done 
+
+US04.04.01 flag 
+
+ 
+US04.02.01 done
+
