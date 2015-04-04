@@ -51,6 +51,13 @@ US06.01.01 is not optionally (cant save when user does not have photo)
 
 US06.02.01 view any attached photographic receipt
 
+US06.03.01 delete any attached photographic receipt
+
+US06.04.01 done
+
+US07.01.01 tags can not be edited after submitted 
+
+
 
 
 
