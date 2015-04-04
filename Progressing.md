@@ -28,10 +28,30 @@ US03.03.01 filter the list of expense claims by tags (crushed when search)
 
 US04.01.01 done
 
+US04.02.01 done
+
+
 US04.03.01 done 
 
-US04.04.01 flag 
+US04.04.01 do not have flag 
 
- 
-US04.02.01 done
+US04.05.01 done 
+
+US04.06.01 done 
+
+US04.07.01 done 
+
+US04.08.01 done 
+
+US04.09.01 attach a geolocation to an editable expense item (optionally)
+
+US05.01.01 whether there is an attached geolocation show on the list
+
+US06.01.01 is not optionally (cant save when user does not have photo)
+
+US06.02.01 view any attached photographic receipt
+
+
+
+
 
