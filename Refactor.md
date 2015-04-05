@@ -6,5 +6,6 @@ Refactors from JDeodorant tool:
 
 In the ClaimEditController, there is a method called setClaim which is design for setting all the attributes of a claim object. However, the original code is recommended to do a "Move Method" refactor be JDeodorant. 
 
-    def int():
-        pass;
+    public Claim setClaim(String cName, String cDescription, String cTag, Date sDate, Date eDate, ArrayList<Destination> destination, String user, ArrayList<Item> items, ArrayList<String> comments) {
+        return claim.setClaim(cName, cDescription, cTag, sDate, eDate, destination, user, items, comments, this);
+    }
