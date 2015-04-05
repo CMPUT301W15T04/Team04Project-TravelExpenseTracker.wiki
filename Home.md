@@ -6,7 +6,7 @@ Hope this wiki give you a brief introduction about our application.
 
 [Refactors](Refactor)
 
-[Use Cases](Use Case)
+[Use Cases (The updated use cases have been added)](Use Case)
 
 [Glossary](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/Glossary)
 
