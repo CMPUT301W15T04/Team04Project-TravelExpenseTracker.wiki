@@ -84,11 +84,12 @@
 (https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/39.PushWhenWifiOn-%28US.09.01.01%29)
 
 The following use cases are added recently.
+
 [40.setMyHomeGeolocation  (US.10.01.01)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/US10.01.01-setMyHomeGeolocation)
 
 [41.specifyGeolocation](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/US10.02.01--specifyGeolocation)
 
-[42.viewGeolocation](https://github.com/CMPUT301W15T04/Team04Projecact-TravelExpenseTracker/wiki/US10.03.01-viewGeolocation)
+[42.viewGeolocation](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/US10.03.01-viewGeolocation)
 
 
 
