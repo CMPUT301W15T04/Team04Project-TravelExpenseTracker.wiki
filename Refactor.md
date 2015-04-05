@@ -1,6 +1,6 @@
 Our Simple Refactors:
 
-At the very beginning, there was only one controller in this app. It is caused by the misunderstanding of the MVC concept. Then we divide it into 3 controllers. After that, since every c
+At the very beginning, there was only one controller in this app. It is caused by the misunderstanding of the MVC concept. Then we divide it into 3 controllers. After that, since every activity which may let the user change any data in the model part, we splited the MyClaimListController into two controller, named MyClaimListController and ClaimEditController. Also, we added searchController.
 
 Refactors from JDeodorant tool:
 
