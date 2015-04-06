@@ -323,38 +323,72 @@ All the team
 
 2.Code Base of Prototype:
 
-All the team. Specifically,
+All the team. 
+
+Specifically,
 
 ## Ji Yang
 **1**
 
-Debugging. Optimize the code. Check the coding style and comments. 
+Debug. Optimize the code. Check the coding style and comments.
 
 **2**
 
-Implementing the tags and destinations feature. 
+Continue on implementing the tags and destinations feature. 
+
+**3**
+
+Write the test cases for US01 and US02
+
+**4**
+
+Do refactors by JDeodorant suggestion. 
+
+**5**
+
+Update the release plan of this project.
 
 ## Yang Zhang
 
 **1**
 
-Debugging. Optimize the code. Check the coding style and comments. 
+Update the recently added requirements. Writing new use cases for US10.x
 
 **2**
 
 Implementing the tags and destinations feature. 
 
+**3**
+
+Writing the test cases for US01 and US02
+
+**4**
+
+Update the UML
+
 ## Chenrui Lei
 
 **1**
 
-Implementing the storage feature which can make the data be pesistence, this part will base on Gson(By Chenrui)
+Implementing the geolocation feature.
+
+**2**
+
+Make a video demo for this project.
+
+**3**
+
+Redesign some parts of UI.
+
+**4**
+
+
 
 ## YouDong Ma
 
 **1**
 
-UML motified  (version 5)
+UML updated
 
 **2**
 
@@ -362,11 +396,15 @@ Test Case motified especially the UI test. (Youdong Ma, Weijie Sun)
 
 **3**
 
-Layout design (Yufei Zhang, Youdong Ma)
+Some Layout re-design (Yufei Zhang, Youdong Ma)
 
 **4**
 
-Activity design (Yufei Zhong, Youdong Ma)
+Javadoc
+
+**5** 
+
+Network features
 
 ## Weijie Sun
 
@@ -376,11 +414,7 @@ UML motified  (version 6)
 
 **2**
 
-Release plan 
-
-**3**
-
-Test Case motified especially the UI test.
+Test Cases for US03 and US06
 
 ##Yufei Zhang
 
@@ -392,42 +426,48 @@ Layout design (Yufei Zhang, Youdong Ma)
 
 Activity design (Yufei Zhong, Youdong Ma)
 
+**3**
+
+Test cases US07 and US08
 
 3.Code Documentation
 
 All the team. Each group member is responsible for the part they are assigned in the **Code Base of Prototype** part.
+The Javadoc in HTML form will be generated and modify by Ji Yang
 
 4.Test Cases
 
-All the team
+All the team. According to the use cases which are assigned to each member.
 
 5.Requirements Specification
 
-
+New use cases are updated by Yang Zhang
 
 6.Object-Oriented Design
 
-
+New UML are updated by Yang Zhang, Ji Yang and Youdong Ma
 
 7.Refactoring
 
-
+Refactors are done by Ji Yang, Yufei Zhang and Weijie Sun
 
 8.Power Use Estimation
 
-
+Chenrui Lei
 
 9.Planning
 
+Ji Yang for the current release plan.
 
+Next iteration design will be finished by the whole team after a discussion.
 
 10.Reuse Statement
 
-
+Everyone should cite any code from others work.
 
 11.Demo Presentation
 
-
+The team.
 
 Bonus: Video Demo
 
