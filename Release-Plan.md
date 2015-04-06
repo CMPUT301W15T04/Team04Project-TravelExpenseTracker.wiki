@@ -380,9 +380,6 @@ Make a video demo for this project.
 
 Redesign some parts of UI.
 
-**4**
-
-
 
 ## YouDong Ma
 
@@ -415,6 +412,10 @@ UML motified  (version 6)
 **2**
 
 Test Cases for US03 and US06
+
+**3**
+
+Implement the geolocation feature(mainly responsible)
 
 ##Yufei Zhang
 
