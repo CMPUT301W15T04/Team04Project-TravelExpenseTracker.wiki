@@ -313,3 +313,122 @@ Project part 4 ends.
 [Link to Release Plan(Project 4)](https://raw.githubusercontent.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/master/doc/ReleasePlanForProjectPart4-1.png)
 **=====================**
 
+**Release plan for project part 5:**
+
+**Task assignment:**
+
+1.Addressing feedback
+
+All the team
+
+2.Code Base of Prototype:
+
+All the team. Specifically,
+
+## Ji Yang
+**1**
+
+Debugging. Optimize the code. Check the coding style and comments. 
+
+**2**
+
+Implementing the tags and destinations feature. 
+
+## Yang Zhang
+
+**1**
+
+Debugging. Optimize the code. Check the coding style and comments. 
+
+**2**
+
+Implementing the tags and destinations feature. 
+
+## Chenrui Lei
+
+**1**
+
+Implementing the storage feature which can make the data be pesistence, this part will base on Gson(By Chenrui)
+
+## YouDong Ma
+
+**1**
+
+UML motified  (version 5)
+
+**2**
+
+Test Case motified especially the UI test. (Youdong Ma, Weijie Sun)
+
+**3**
+
+Layout design (Yufei Zhang, Youdong Ma)
+
+**4**
+
+Activity design (Yufei Zhong, Youdong Ma)
+
+## Weijie Sun
+
+**1**
+
+UML motified  (version 6)
+
+**2**
+
+Release plan 
+
+**3**
+
+Test Case motified especially the UI test.
+
+##Yufei Zhang
+
+**1**
+
+Layout design (Yufei Zhang, Youdong Ma)
+
+**2**
+
+Activity design (Yufei Zhong, Youdong Ma)
+
+
+3.Code Documentation
+
+All the team. Each group member is responsible for the part they are assigned in the **Code Base of Prototype** part.
+
+4.Test Cases
+
+All the team
+
+5.Requirements Specification
+
+
+
+6.Object-Oriented Design
+
+
+
+7.Refactoring
+
+
+
+8.Power Use Estimation
+
+
+
+9.Planning
+
+
+
+10.Reuse Statement
+
+
+
+11.Demo Presentation
+
+
+
+Bonus: Video Demo
+
+This task is assigned to Chenrui Lei only. Other 5 guys only do the review for the video demo.
