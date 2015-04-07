@@ -5,6 +5,7 @@ You can navigate to any content of this wiki by clicking right-side hyperlinks.
 Hope this wiki give you a brief introduction about our application.
 
 Vedio Demo: https://www.youtube.com/watch?v=8_kg0zq-wqg&feature=youtu.be
+Vedio Demo: https://www.youtube.com/watch?v=m2vk2OhicIY&feature=youtu.be
 
 [Documentation](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/tree/master/CMPUT301W15T04Team04Project/javadoc)
 
