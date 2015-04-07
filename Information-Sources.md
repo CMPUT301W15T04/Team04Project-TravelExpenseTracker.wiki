@@ -42,3 +42,29 @@ https://github.com/rayzhangcl/ESDemo
 search response
 
 https://github.com/rayzhangcl/ESDemo
+
+MapReceiver
+
+https://code.google.com/p/osmbonuspack/source/browse/trunk/OSMBonusPack/src/org/osmdroid/bonuspack/overlays/MapEventsReceiver.java
+
+mapOverLay
+
+https://code.google.com/p/osmbonuspack/source/browse/trunk/OSMBonusPack/src/org/osmdroid/bonuspack/overlays/MapEventsOverlay.java
+
+NoSwipeViewPager
+
+https://github.com/guardianproject/InformaApp
+
+XListView
+
+https://github.com/Maxwin-z/XListView-Android 
+
+
+XListViewFooter
+
+ https://github.com/Maxwin-z/XListView-Android
+
+XListViewHeader
+
+https://github.com/Maxwin-z/XListView-Android
+
