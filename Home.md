@@ -4,6 +4,8 @@ You can navigate to any content of this wiki by clicking right-side hyperlinks.
 
 Hope this wiki give you a brief introduction about our application.
 
+[Documentation](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/tree/master/CMPUT301W15T04Team04Project/javadoc)
+
 [Refactors](Refactor)
 
 [Use Cases (The updated use cases have been added)](Use Case)
