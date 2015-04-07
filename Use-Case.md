@@ -93,6 +93,8 @@ The following use cases are added recently.
 
 [US02.03.01 color code by the distance of geolocation](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/US02.03.01-color-code-by-the-distance-of-geolocation)
 
+[  US04.09.01 attach a geolocation to item (when its editable)(optional)](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/US04.09.01-attach-a-geolocation-to-item-%28when-its-editable%29%28optional%29)
+
 
 
 
