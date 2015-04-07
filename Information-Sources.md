@@ -6,4 +6,6 @@ http://stackoverflow.com/questions/9405561/test-if-a-button-starts-a-new-activit
 
 https://github.com/joshua2ua/BogoPicLab
 
-[How to Maven https://github.com/osmdroid/osmdroid/wiki/HowToMaven](https://github.com/osmdroid/osmdroid/wiki/HowToMaven)
+[How to Maven ](https://github.com/osmdroid/osmdroid/wiki/HowToMaven)
+
+https://github.com/osmdroid/osmdroid/wiki/HowToMaven
