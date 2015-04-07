@@ -27,5 +27,5 @@ Therefore, we build a new class called Destination.
 
 Type checking problems are solved by automatically correction.
 
-
-There are also some other refactored code recommendation, for example, the signin and logout functions in MainAcitivity. However, most of them will involve tons of changes in the whole project. It may not be a good idea to change all of them at this time.
+**Summary:**
+Most suggestion from JDeodorant are good and valueble to make changes. There are also some other refactored code recommendation, for example, some controllers which are responsible to modify some data stored. However, most of them will involve tons of changes in the whole project structure. It may not be a good idea to change all of them at this time.
