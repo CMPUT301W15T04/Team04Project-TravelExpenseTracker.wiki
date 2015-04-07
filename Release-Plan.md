@@ -279,39 +279,17 @@ Layout design (Yufei Zhang, Youdong Ma)
 
 Activity design (Yufei Zhong, Youdong Ma)
 
-## All tasks 
-
-
-**1**    Addressing Feedback:
-    Address any TA feedback on the previous project part.
-
-**2**    Code Base of Prototype:
-    Your system will be demonstrated in the lab and its source code will be inspected. The code should conform to some consistent coding convention. At this point, your prototype should be implemented to provide something tangible to the user, supporting about half the requirements. Deliver the source code to your source repository.
-
-    The code base must be synchronized with the test cases and the requirements spec and the UML diagrams.
-
-**3**    Code Documentation:
-    For each source code file, you should have a brief introductory comment describing its purpose or role within the application or a design pattern, as well as any currently outstanding issues. Provide Javadoc interface documentation for your use cases and basic command classes and their public methods (at least). Deliver the compiled Javadoc documentation to your source repository.
-
-**4**    Test Cases:
-    Provide JUnit test cases for your model classes and public methods. The interface to your model should be complete (and documented, above); however, the implementation need not be complete. Applying test-driven development, the test suite should test the entire interface of the model (not only the working part). Some tests will obviously fail because of incomplete functionality, and that is fine. Deliver the test code to your source repository. If you have test data files, also include those. Test the use cases and ensure that the intent of the use case is encoded in the use case tests.
-
-**5**    Object-Oriented Design:
-    Update your object-oriented design using a UML class diagram (or diagrams), including detail on key attributes and methods. Include notes on the use of design patterns among the classes. The diagram(s) may be reverse engineered from the code, but must be edited, arranged, and selective (not a raw dump). The diagram(s) must be neat and tidy, and drawn well using tools like eUML2 and dia and embedded as image(s) in your team wiki. The diagram(s) will likely evolve.
-
-**6**    Release Planning:
-    Plan the major use cases and user stories that need to be done for project part 5. This plan will likely evolve and should be maintained up-to-date in your team wiki. It should be clear from the plan the progress towards satisfying all the specified requirements.
-
-**7**    Reuse Statement:
-    Document instances of software reuse. Give proper credit to the original developers. Obtain approval for the use of third-party libraries as appropriate. Enter this information in your team wiki.
-
-
 
 
 **Mar 16:**
 Project part 4 ends.
 [Link to Release Plan(Project 4)](https://raw.githubusercontent.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/master/doc/ReleasePlanForProjectPart4-1.png)
 **=====================**
+
+
+
+
+**==============================================**
 
 **Release plan for project part 5:**
 
