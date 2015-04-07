@@ -26,3 +26,18 @@ http://stackoverflow.com/questions/13116104/best-practice-to-reference-the-paren
  convert a image into Base64 string
 
 http://stackoverflow.com/questions/4830711/how-to-convert-a-image-into-base64-string
+
+net.ConnectivityManager
+
+http://www.programcreek.com/java-api-examples/index.php?api=android.net.ConnectivityManager
+
+hits
+
+https://github.com/rayzhangcl/ESDemo
+
+search hits
+https://github.com/rayzhangcl/ESDemo 
+
+search response
+
+https://github.com/rayzhangcl/ESDemo
