@@ -491,3 +491,17 @@ Finish all the test cases, check all the requirements for part 5
 
 **Due on Apr. 7th.**
 
+
+
+**Next Iteration Plan (For project part 6)**
+
+As we mentioned in our refactor report, there are still many codes could be refactored to preform a more efficient application. So we need to keep the refactor in progress.
+
+Our UI is not good at this time, Yufei and Chenrui could find some resource on the Internet and give suggestion to the team. If there is any good idea about how to make our application look better. The advice will be approved.
+
+Also, the application need to use more design pattern for a more clear struture.
+
+The team should pay more attention on how to do TDD. Keep implementing testing code.
+
+The data flow always give the server a heavy burden, the team needs to find how to solve this. At this moment we suppose there are problems with our ES. It will be a start point of solving this problm
+
