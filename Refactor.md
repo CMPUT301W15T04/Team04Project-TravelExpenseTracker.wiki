@@ -4,6 +4,8 @@ At the very beginning, there was only one controller in this app. It is caused b
 
 Refactors from JDeodorant tool:
 
+We do several refactors by using JDeodorant, here is two example which is easy to describe.
+
 In the ClaimEditController.java, there is a method called setClaim which is design for setting all the attributes of a claim object. However, the original code is recommended to do a "Move Method" refactor be JDeodorant. 
 This is the code after refactoring
 
