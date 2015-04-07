@@ -4,12 +4,13 @@ At the very beginning, there was only one controller in this app. It is caused b
 
 Refactors from JDeodorant tool:
 
-In the ClaimEditController, there is a method called setClaim which is design for setting all the attributes of a claim object. However, the original code is recommended to do a "Move Method" refactor be JDeodorant. 
+In the ClaimEditController.java, there is a method called setClaim which is design for setting all the attributes of a claim object. However, the original code is recommended to do a "Move Method" refactor be JDeodorant. 
 This is the code after refactoring
 
     public Claim setClaim(String cName, String cDescription, String cTag, Date sDate, Date eDate, ArrayList<Destination> destination, String user, ArrayList<Item> items, ArrayList<String> comments) {
         return claim.setClaim(cName, cDescription, cTag, sDate, eDate, destination, user, items, comments, this);
     }
 
+In FragmentEditItem2.java, there is a method called getPath. But this refactor involves some code in other .java file. I won't attach all of them.
 
-There are also some other refactors recommendation, for example, the signin and logout functions in MainAcitivity. However, most of them will involved tons of changes in the whole project. It may not be a good idea to change all of them. 
+There are also some other refactored code recommendation, for example, the signin and logout functions in MainAcitivity. However, most of them will involve tons of changes in the whole project. It may not be a good idea to change all of them at this time.
