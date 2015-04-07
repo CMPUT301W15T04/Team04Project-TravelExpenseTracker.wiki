@@ -9,3 +9,5 @@ https://github.com/joshua2ua/BogoPicLab
 [How to Maven ](https://github.com/osmdroid/osmdroid/wiki/HowToMaven)
 
 https://github.com/osmdroid/osmdroid/wiki/HowToMaven
+
+https://github.com/joshua2ua/CurrentLocation
