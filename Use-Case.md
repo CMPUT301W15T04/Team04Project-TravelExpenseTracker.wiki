@@ -91,6 +91,8 @@ The following use cases are added recently.
 
 [42.viewGeolocation](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/US10.03.01-viewGeolocation)
 
+[US02.03.01 color code by the distance of geolocation](https://github.com/CMPUT301W15T04/Team04Project-TravelExpenseTracker/wiki/US02.03.01-color-code-by-the-distance-of-geolocation)
+
 
 
 
