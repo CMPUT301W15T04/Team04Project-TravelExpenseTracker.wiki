@@ -451,3 +451,43 @@ The team.
 Bonus: Video Demo
 
 This task is assigned to Chenrui Lei only. Other 5 guys only do the review for the video demo.
+
+
+**Mar 20th:**
+
+Youdong and Yufei start working on the network features.
+
+Weijie and Chenrui start working on the item features.
+
+Ji Yang and Yang Zhang start working on their test cases
+
+**Mar 24th:**
+
+Yang Zhang should update the UML
+
+**Apr 1st:**
+
+The team should check all the use cases again
+
+Also, some important refactors should be started
+
+**Apr 2nd:**
+
+A new serie of user story has been introduced
+
+**Apr 3rd:**
+
+Youdong and Weijie start working on geolocation feature
+
+Ji and Yufei should start checking the refactored parts
+
+**Apr 5th:**
+
+Yang Zhang and Ji Yang should check and update the UML again.
+
+**Apr 6th:**
+
+Finish all the test cases, check all the requirements for part 5
+
+**Due on Apr. 7th.**
+
